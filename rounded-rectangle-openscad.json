@@ -1,0 +1,14 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "height": "50",
+            "r1": "-3",
+            "r2": "-3",
+            "r3": "3",
+            "r4": "3",
+            "thickness": "10",
+            "width": "100"
+        }
+    }
+}

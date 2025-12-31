@@ -1,0 +1,29 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "$fa": "8",
+            "$fs": "0.25",
+            "chamfer_holes": "true",
+            "clamp_height": "21",
+            "corner_radius": "3",
+            "crush_ribs": "true",
+            "enable_thumbscrew": "false",
+            "enable_zsnap": "true",
+            "gridx": "1",
+            "gridy": "3",
+            "gridz": "1",
+            "gridz_define": "0",
+            "height_internal": "0",
+            "magnet_holes": "false",
+            "only_corners": "false",
+            "position_x": "0",
+            "position_y": "0",
+            "printable_hole_top": "true",
+            "refined_holes": "true",
+            "screw_holes": "false",
+            "style_lip": "1",
+            "wall_thickness": "3"
+        }
+    }
+}
